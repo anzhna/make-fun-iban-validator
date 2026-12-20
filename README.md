@@ -1,3 +1,9 @@
+![make.fun competition](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9.svg)
+![live rank](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/anzhna/make-fun-iban-validator/rank.svg)
+![live reward](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/anzhna/make-fun-iban-validator/reward.svg)
+
+Entry for the make.fun bounty: [Fastest Bulk IBAN Checksum Validator in Node](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
+
 # Fastest Bulk IBAN Checksum Validator in Node
 
 Trial entry for the make.fun bounty:
